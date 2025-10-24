@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume — Yodchan Suphaphan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-grid">
+            <div class="hero">
+                <h1 id="res-name" class="name">Yodchan Suphaphan</h1>
+                <p id="res-title" class="title">Frontend Developer & UI Designer</p>
+                <p id="res-location" class="location">กรุงเทพมหานคร, ประเทศไทย • <a href="#contact">ติดต่อ</a></p>
+            </div>
+            <!-- edit button removed to keep the public resume clean; edit page remains at edit_resume.html -->
+        </div>
+    </header>
+
+    <main class="container main-grid">
+        <aside class="sidebar">
+            <section class="profile profile-card">
+                <div id="res-avatar" class="avatar">YS</div>
+                <h3 id="profile-name" class="profile-name">Yodchan Suphaphan</h3>
+                <p class="small" id="profile-title">Frontend Developer & UI Designer</p>
+                <h3>ติดต่อ</h3>
+                <ul id="res-contact" class="contact-list">
+                    <li><strong>Email:</strong> <a id="res-email" href="mailto:you@example.com">you@example.com</a></li>
+                    <li><strong>โทร:</strong> <a id="res-phone" href="tel:+66000000000">+66 0-0000-0000</a></li>
+                    <li><strong>GitHub:</strong> <a id="res-github" href="#">github.com/username</a></li>
+                    <li><strong>Portfolio:</strong> <a id="res-portfolio" href="#">example.com</a></li>
+                </ul>
+            </section>
+
+            <section class="skills">
+                <h3>ทักษะ</h3>
+                <ul id="res-skills" class="skill-list">
+                    <!-- populated by scripts.js -->
+                </ul>
+            </section>
+
+            <section class="education">
+                <h3>การศึกษา</h3>
+                <div id="res-education">
+                    <!-- education items injected by scripts.js -->
+                </div>
+            </section>
+        </aside>
+
+        <section class="content">
+
+            <section class="experience">
+                <h2>ประสบการณ์ทำงาน</h2>
+                <div id="res-experience">
+                    <!-- experience items injected by scripts.js -->
+                </div>
+            </section>
+
+            <section class="projects">
+                <h2>ผลงานเด่น</h2>
+                <div id="res-projects" class="project-list">
+                    <!-- projects injected by scripts.js -->
+                </div>
+            </section>
+
+            <section class="summary">
+                <h2>สรุปย่อ</h2>
+                <p id="res-summary">นักพัฒนาฝั่งหน้า (Frontend) ที่ชอบออกแบบ UI และสร้างประสบการณ์ผู้ใช้ที่ใช้งานง่าย มีประสบการณ์ทำงานกับ React, HTML, CSS และระบบ REST API พร้อมทำงานร่วมกับทีมออกแบบและทีมแบ็กเอนด์ได้เป็นอย่างดี</p>
+            </section>
+
+            <section id="contact" class="contact">
+                <h2>ติดต่อ</h2>
+                <p id="res-contact-text">ถ้าต้องการพูดคุยเกี่ยวกับงานหรือโอกาสการร่วมงาน โปรดส่งอีเมลมาที่ <a id="res-contact-email" href="mailto:you@example.com">you@example.com</a> หรือเชื่อมต่อผ่าน <a id="res-contact-linkedin" href="#">LinkedIn</a>.</p>
+            </section>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2025 Yodchan Suphaphan — สร้างด้วย HTML & CSS</p>
+
+            <p>ติดต่อฉันได้ที่: 
+                <a href="nkegamer1@gmail.com">nkegamer1@gmail.com</a> | 
+                <a href="https://www.facebook.com/">Facebook</a> | 
+                <a href="https://github.com/nell111-dev">GitHub</a>
+            </p>
+
+        </div>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
